@@ -1,0 +1,19 @@
+# Dados brutos
+data/raw/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
