@@ -60,3 +60,16 @@ O arquivo de 2025 possui:
 Os dados são disponibilizados pelo Operador Nacional do Sistema Elétrico (ONS) sob a licença **Creative Commons Atribuição**.
 
 Fonte dos dados: ONS — Dados Hidrológicos - Reservatórios. Os dados foram obtidos do portal oficial e processados para fins acadêmicos neste projeto.
+
+## Ambiente de desenvolvimento
+
+O projeto utiliza um ambiente virtual Python (`.venv`) para manter suas dependências isoladas do ambiente global da máquina.
+
+Versões utilizadas:
+
+- Python 3.12.4
+- pandas 3.0.6
+- NumPy 2.5.3
+- Jupyter 1.1.1
+
+As dependências do projeto estão registradas no arquivo `requirements.txt`.
